@@ -1,0 +1,16 @@
+{
+  "name": "lesson-pro-100x",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LESSON PRO 100X — расписание и домашние задания",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
